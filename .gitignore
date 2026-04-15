@@ -1,0 +1,17 @@
+# SBT Build Directories
+
+/project/
+/target/
+out/
+
+build/
+.gradle/
+build.gradle
+krun.sh
+
+/data
+
+.idea
+*.iml
+
+/notebook/.ipynb_checkpoints
